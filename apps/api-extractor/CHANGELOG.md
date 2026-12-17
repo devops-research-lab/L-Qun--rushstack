@@ -1,6 +1,18 @@
 # Change Log - @microsoft/api-extractor
 
-This log was last generated on Sat, 14 Dec 2024 01:11:07 GMT and should not be manually modified.
+This log was last generated on Thu, 09 Jan 2025 01:10:10 GMT and should not be manually modified.
+
+## 7.49.1
+Thu, 09 Jan 2025 01:10:10 GMT
+
+_Version update only_
+
+## 7.49.0
+Tue, 07 Jan 2025 22:17:32 GMT
+
+### Minor changes
+
+- Upgrade the bundled compiler engine to TypeScript 5.7.2
 
 ## 7.48.1
 Sat, 14 Dec 2024 01:11:07 GMT

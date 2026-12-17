@@ -1,6 +1,16 @@
 # Change Log - @rushstack/lookup-by-path
 
-This log was last generated on Wed, 18 Dec 2024 01:11:33 GMT and should not be manually modified.
+This log was last generated on Thu, 09 Jan 2025 01:10:10 GMT and should not be manually modified.
+
+## 0.5.2
+Thu, 09 Jan 2025 01:10:10 GMT
+
+_Version update only_
+
+## 0.5.1
+Tue, 07 Jan 2025 22:17:32 GMT
+
+_Version update only_
 
 ## 0.5.0
 Wed, 18 Dec 2024 01:11:33 GMT
